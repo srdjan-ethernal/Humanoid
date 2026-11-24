@@ -478,6 +478,22 @@
         "caption": "AI-generated editorial concept. Fictional sensor hardware and sample contact; no commercial compatibility or measurement result is implied.",
         "prompt": "Use case: photorealistic-natural. Second distinct premium robotics journal photograph, 16:9 landscape. Macro three-quarter view of a fictional humanoid two-finger gripper mounted stationary on a graphite laboratory fixture. One small dark tactile sensor pad makes gentle visible contact with an unmarked smooth polymer sample, while an identical clean spare sample sits separately in a tray. Show believable sensor wiring, tiny fasteners, textured elastomer pad and precisely machined metal supports. Generic compact data acquisition interface is softly out of focus beside it; an ivory humanoid torso is softly blurred in the distant background. No hands near machinery. Warm side light with subtle cool fill, rich dark graphite palette, restrained lime status accent, exceptionally convincing macro engineering photography, 85mm lens, shallow depth of field, realistic physical scale. Fictional conceptual hardware, no commercial product imitation. No colorful heatmaps, no text, labels, numbers, logos, watermark, holograms or science-fiction effects."
       }
+    ],
+    "joint-encoder-feedback-after-integration": [
+      {
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/nov24images/joint-encoder-feedback-after-integration-01.png",
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a20c8f-8bc3-7780-988b-cd9d03078d60/exec-9afcb91b-243e-4a48-bd25-827dccca67a8.png",
+        "alt": "An engineer reviews position traces beside a fictional humanoid with its forearm supported on a laboratory fixture.",
+        "caption": "AI-generated editorial concept. Fictional humanoid hardware illustrates a position-feedback review.",
+        "prompt": "Use case: photorealistic-natural. Premium editorial robotics journal photograph, 16:9 landscape. A fictional ivory and graphite humanoid stands stationary at a sophisticated engineering laboratory bench, with its forearm supported in a secure fixture and an exposed realistic elbow joint revealing a compact metallic rotary encoder ring and precisely routed cables. An engineer in navy workwear reviews a laptop showing only abstract position trace curves, no readable text. A small unmarked reference fixture sits beside the arm. Convincing machined metal, practical mechanical proportions, warm tall-window daylight with subtle cool task lighting, rich graphite shadows and restrained lime status accents. High-end documentary product photography, 50mm lens, shallow depth of field, natural anatomy. Fictional conceptual hardware rather than a recognizable commercial robot or encoder. No person touching powered equipment, no text, numbers, labels, logos, watermarks, holograms, glowing effects or sci-fi imagery."
+      },
+      {
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/nov24images/joint-encoder-feedback-after-integration-02.png",
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a20c8f-8bc3-7780-988b-cd9d03078d60/exec-6886205e-98a9-44a2-ace9-5c3ba30ec599.png",
+        "alt": "A fictional humanoid joint exposes a circular encoder ring and readhead beside an unmarked reference block.",
+        "caption": "AI-generated editorial concept. Fictional encoder hardware and a reference fixture; no commercial compatibility or measured performance is implied.",
+        "prompt": "Use case: photorealistic-natural. Second distinct premium robotics editorial photograph, wide 16:9 landscape. Macro three-quarter view of a fictional humanoid knee or elbow joint securely mounted on a graphite laboratory fixture. The ivory shell is partly removed to reveal a beautifully machined circular encoder ring, a tiny noncontact readhead and a restrained cable connector, with clearly plausible scale and precision mounting features. An unmarked mechanical reference block sits beside the joint; a complete ivory humanoid torso is softly blurred in the distant background. No people or hands near the mechanism. Warm side light, cool laboratory fill, rich graphite palette and subtle lime status accent, tactile metal machining marks, realistic optics and cabling, high-end macro product photography, 85mm lens, shallow depth of field. Fictional conceptual equipment rather than a recognizable commercial encoder. No text, labels, numbers, logos, watermark, holograms, glowing rings or science-fiction effects."
+      }
     ]
   }
 }

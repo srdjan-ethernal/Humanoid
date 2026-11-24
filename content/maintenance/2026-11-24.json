@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-24",
+  "articleSlug": "joint-encoder-feedback-after-integration",
+  "title": "The joint reports a position. Which position is it?",
+  "englishWords": 1060,
+  "originalImages": 2,
+  "languages": [
+    "en",
+    "sr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "zh",
+    "ja"
+  ],
+  "newCatalogItem": "rls-aksim-2",
+  "catalogRecords": 122,
+  "parts": 54,
+  "kits": 17,
+  "suppliers": 200,
+  "newOfficialLinks": [
+    "https://www.rls.si/eng/encoder-handbook/singleturn-vs-multiturn",
+    "https://www.rls.si/eng/encoder-handbook/resolution-accuracy-repeatability",
+    "https://www.rls.si/eng/encoder-handbook/how-to-select-an-encoder",
+    "https://www.rls.si/eng/aksim-2-off-axis-rotary-absolute-encoder"
+  ],
+  "correctedLinks": [],
+  "linkAudit": {
+    "attempted": 237,
+    "reachable": 212,
+    "unconfirmed": 25,
+    "removed": 0
+  },
+  "checks": [
+    "check-i18n.cjs",
+    "catalog category/search/translated search/price filters",
+    "all previous articles unchanged",
+    "two original images visually inspected"
+  ],
+  "browserQA": "Unavailable: browser inventory is empty. Desktop/mobile visual rendering could not be verified.",
+  "publication": "Prepared for main push, GitHub Pages and existing owner-private Sites publication."
+}

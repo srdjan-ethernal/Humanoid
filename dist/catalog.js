@@ -2060,12 +2060,14 @@ window.HM_DATA = {
       "component_category": "Encoders",
       "source_urls": [
         "https://info.renishaw.com/Encoders-Robotics",
-        "https://www.renishaw.com/en/introduction-to-encoder-systems--47256"
+        "https://www.renishaw.com/en/introduction-to-encoder-systems--47256",
+        "https://www.rls.si/eng/aksim-2-off-axis-rotary-absolute-encoder"
       ],
       "checked_date": "2026-10-25",
       "price": null,
       "id": 114,
-      "directory_category": "Parts"
+      "directory_category": "Parts",
+      "link_checked_date": "2026-11-24"
     },
     {
       "company": "HEIDENHAIN group",
@@ -6181,6 +6183,27 @@ window.HM_DATA = {
         "SKU": "DG-01"
       },
       "checked": "2026-11-20"
+    },
+    {
+      "id": "rls-aksim-2",
+      "maker": "Renishaw / RLS",
+      "makerId": 114,
+      "name": "RLS AksIM-2 encoder module",
+      "category": "Parts",
+      "use": "Research",
+      "status": "Contact manufacturer",
+      "price": null,
+      "currency": "USD",
+      "image": null,
+      "source": "https://www.rls.si/eng/aksim-2-off-axis-rotary-absolute-encoder",
+      "desc": "An off-axis absolute rotary magnetic encoder family with a readhead and magnetic ring for integration into space-constrained mechanisms.",
+      "note": "Select the exact readhead, ring, communication interface and documentation revision with RLS. Mounting, reference behavior and robot-controller compatibility require configuration-specific review. Confirm quotation and current supply directly with the manufacturer.",
+      "form": "Absolute encoder",
+      "specs": {
+        "Brand": "RLS",
+        "Reading": "Off-axis rotary magnetic"
+      },
+      "checked": "2026-11-24"
     }
   ]
 };

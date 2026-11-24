@@ -1,5 +1,70 @@
 [
   {
+    "slug": "joint-encoder-feedback-after-integration",
+    "date": "2026-11-24",
+    "updated": "2026-11-24",
+    "category": "Components",
+    "title": "The joint reports a position. Which position is it?",
+    "excerpt": "Specify encoder feedback as an integration record: measurement location, turn counting, reference state, interface and a repeatable check after an accepted change.",
+    "image": "assets/journal/joint-encoder-feedback-after-integration-01-premium.webp",
+    "imageClass": "premium-art",
+    "imageAlt": "An engineer reviews position traces beside a fictional humanoid with its forearm supported on a laboratory fixture.",
+    "imageCaption": "AI-generated editorial concept. Fictional humanoid hardware illustrates a position-feedback review.",
+    "inlineImage": "assets/journal/joint-encoder-feedback-after-integration-02-premium.webp",
+    "inlineAlt": "A fictional humanoid joint exposes a circular encoder ring and readhead beside an unmarked reference block.",
+    "inlineCaption": "AI-generated editorial concept. Fictional encoder hardware and a reference fixture; no commercial compatibility or measured performance is implied.",
+    "takeaway": "Identify what the feedback represents before using it as joint evidence. Encoder position, a maintained reference and the application’s joint coordinate are related records rather than interchangeable labels.",
+    "intro": "A humanoid controller displays a changing joint angle, and the value looks plausible. That is an important integration milestone, but it leaves several questions open. Which shaft or mechanism produced the measurement? What happened to the reference after the last restart? Does the application interpret the same direction and units as the controller? A useful encoder review makes those relationships visible before a purchasing decision or accepted hardware change. This guide proposes an evidence record for an integration team. It does not give wiring instructions, define a universal homing procedure or report an independent encoder test.",
+    "sections": [
+      [
+        "Locate the measurement in the mechanism",
+        "Begin with a drawing that shows the encoder in relation to the motor, transmission and joint output. Record the exact device, readhead or scale arrangement, mounting revision and acquisition interface. An entry called elbow position is not enough if the engineer cannot determine which physical movement it describes. Keep the corresponding application channel beside the drawing so that saved data can be connected to the installed assembly.\n\nAsk the responsible supplier how that observation becomes the joint coordinate used by the controller. Document any configured relationship rather than reconstructing it from a product name or a photograph. A replacement mechanism can leave a familiar channel name in place while changing the underlying configuration. The useful record follows the measurement through the installed system and states which relationships have been confirmed and which remain questions for the integrator."
+      ],
+      [
+        "Specify the required position range and retained state",
+        "RLS distinguishes singleturn encoders, whose codes repeat with each shaft revolution, from multiturn absolute encoders that identify position across a specified number of revolutions. Its handbook also explains that retaining a turn count through unpowered movement requires an appropriate implementation. Those distinctions are a starting point for a supplier discussion, not proof that every absolute encoder behaves alike at restart.\n\nDescribe what the application needs to know after an approved power cycle or service event. Ask which state belongs to the sensor and which is maintained elsewhere in the system. Keep the exact product documentation and controller configuration with the answer. Do not turn a general absolute-position claim into an assumption about an entire joint coordinate. If the team cannot explain the expected startup state, resolve that question before treating the displayed value as a recovered reference."
+      ],
+      [
+        "Keep resolution, accuracy and repeatability separate",
+        "RLS treats resolution, accuracy and repeatability as distinct encoder properties, and notes that more resolution does not automatically mean more accuracy. Preserve that distinction when creating a comparison sheet. A larger count range can make a display look more detailed without establishing how closely the installed measurement corresponds to the physical position needed by the application.\n\nAsk which documented specification applies to the selected configuration and how it was established. Keep component information separate from an assessment of the assembled joint. Explain the application question that a proposed comparison should answer: a consistent return to an agreed reference, for example, is a different question from agreement with an independent position reference. The review should identify the evidence and its scope rather than awarding a better rating simply because one catalog lists a larger bit count."
+      ],
+      [
+        "Make interface and coordinate meaning explicit",
+        "Collect the documentation for the exact output and the equipment that reads it. Record the selected interface, relevant software version, units, direction convention and configuration revision. RLS includes interface and diagnostics among encoder-selection considerations. A matching interface name alone is insufficient evidence that the installed acquisition and interpretation have been reviewed together. Model-specific details belong in the supplier documentation, not in a generic wiring recipe.\n\nKeep original observations beside any converted values used by the application. Record how device identity is associated with the intended joint, especially when similar modules are exchanged during service. Ask the software owner to explain how invalid or unavailable feedback is represented and handled through the supported interface. A plausible number should not silently replace an unresolved status. This makes a future data review understandable without relying on the person who first connected the equipment."
+      ],
+      [
+        "Review reference behavior under supported commissioning conditions",
+        "Prepare the comparison with the responsible integrator using the robot manufacturer’s supported commissioning conditions. Agree on the initial configuration, the observations to preserve and the reference method appropriate to the installation. Record the meaning of a reference, offset or homing state in the selected system. Avoid importing an operation from another controller just because its menu uses a familiar term.\n\nIf the approved comparison includes a restart or service-state transition, preserve the expected and observed state on both sides of that event. Record interventions and unexpected results instead of resetting values until the display looks convenient. Keep the distinction between demonstrating a repeatable observation and validating an entire control function. The review should produce a documented question or accepted result for that configuration, without inventing a universal motion sequence, tolerance or recovery action."
+      ],
+      [
+        "Make feedback evidence survive the next replacement",
+        "Finish with a compact record containing the device identity, mechanical location, interface configuration, reference definitions and representative observations. State the conclusion at the level supported by the comparison. An unexplained startup difference can be a valuable finding when the record makes its conditions clear. It should become a supplier question rather than an undocumented software correction that the next engineer must rediscover.\n\nDefine which accepted changes require another review: an encoder replacement, moved readhead, revised mounting, changed transmission, controller update or altered coordinate conversion. Preserve the previous configuration and the evidence for the new one. When asking for a quote, request the drawings, interface documents and support information needed to reproduce that exact arrangement. This connects purchasing to the integration record and makes position feedback a maintained part of the humanoid application, rather than an assumed property of a component label."
+      ]
+    ],
+    "checklist": [
+      "Identify the physical measurement location and the application channel.",
+      "Document singleturn or multiturn behavior and the required startup state.",
+      "Separate resolution, accuracy and repeatability in comparisons.",
+      "Keep interface, units, direction and reference definitions together.",
+      "Preserve observations after approved replacements and configuration changes."
+    ],
+    "sources": [
+      [
+        "RLS: singleturn and multiturn encoder behavior",
+        "https://www.rls.si/eng/encoder-handbook/singleturn-vs-multiturn"
+      ],
+      [
+        "RLS: encoder resolution, accuracy and repeatability",
+        "https://www.rls.si/eng/encoder-handbook/resolution-accuracy-repeatability"
+      ],
+      [
+        "RLS: selecting an encoder and its interface",
+        "https://www.rls.si/eng/encoder-handbook/how-to-select-an-encoder"
+      ]
+    ],
+    "reviewNote": "Prepared and references reviewed: 24 November 2026. This original practical guide does not report an independent hardware test. Use exact model and robot documentation for installation, reference procedures and commissioning."
+  },
+  {
     "slug": "tactile-sensor-baselines-for-humanoid-robots",
     "date": "2026-11-20",
     "updated": "2026-11-20",

@@ -2059,12 +2059,14 @@
     "component_category": "Encoders",
     "source_urls": [
       "https://info.renishaw.com/Encoders-Robotics",
-      "https://www.renishaw.com/en/introduction-to-encoder-systems--47256"
+      "https://www.renishaw.com/en/introduction-to-encoder-systems--47256",
+      "https://www.rls.si/eng/aksim-2-off-axis-rotary-absolute-encoder"
     ],
     "checked_date": "2026-10-25",
     "price": null,
     "id": 114,
-    "directory_category": "Parts"
+    "directory_category": "Parts",
+    "link_checked_date": "2026-11-24"
   },
   {
     "company": "HEIDENHAIN group",
