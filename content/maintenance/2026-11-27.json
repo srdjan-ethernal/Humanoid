@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "status": "prepared_not_published",
+  "articleSlug": "force-torque-reference-records-for-humanoid-robots",
+  "draftBundle": "../nov27-bundle.json",
+  "englishWords": 1003,
+  "originalImages": 2,
+  "translations": "Not completed; bundle contains English only.",
+  "blocker": "Sites source synchronization failed: DNS/connect443, reported by root.",
+  "linkAudit": {
+    "attempted": 241,
+    "reachable": 0,
+    "unconfirmed": 241,
+    "removed": 0
+  },
+  "newOfficialLinks": [
+    "https://www.ati-ia.com/app_content/documents/9610-05-Capacitive%206-Axis%20Force%20Sensor.pdf",
+    "https://blog.robotiq.com/knowledge/operation-and-calibration-of-the-ft-300s-5-1736280819067"
+  ],
+  "resume": "Reuse existing draft and two original images. Finish seven translations, synchronize Sites source, integrate once, validate, publish. No production source content changed."
+}

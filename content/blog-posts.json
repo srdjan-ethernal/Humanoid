@@ -1,5 +1,66 @@
 [
   {
+    "slug": "force-torque-reference-records-for-humanoid-robots",
+    "date": "2026-11-27",
+    "updated": "2026-11-27",
+    "category": "Components",
+    "title": "The display reads zero. What became the reference?",
+    "excerpt": "Document force-torque sensor bias as an application state, with the tool configuration and before-and-after observations that explain what zero means.",
+    "image": "assets/journal/force-torque-reference-records-for-humanoid-robots-01-premium.webp",
+    "imageClass": "premium-art",
+    "imageAlt": "An engineer reviews force-torque traces beside a fictional humanoid wrist sensor and open gripper.",
+    "imageCaption": "AI-generated editorial concept. Fictional humanoid hardware illustrates a force-torque reference review.",
+    "inlineImage": "assets/journal/force-torque-reference-records-for-humanoid-robots-02-premium.webp",
+    "inlineAlt": "A fictional wrist force-torque transducer is held in a laboratory fixture beside a separate reference object.",
+    "inlineCaption": "AI-generated editorial concept. Fictional sensor hardware; no commercial compatibility or measured result is implied.",
+    "takeaway": "A bias operation changes the measurement reference. Keep its conditions with the data instead of treating a zero-looking display as evidence that the whole measurement chain is validated.",
+    "intro": "A humanoid presents a neat force-torque graph after an operator selects a zero command. The interface now looks ready, but the important question is what changed in the measurement record. Which loads and processing stages were present when that reference was accepted? This guide proposes a practical evidence workflow for an integration team. It does not provide a calibration recipe, a force limit or a universal procedure for resetting a robot sensor.",
+    "sections": [
+      [
+        "Name the observation before resetting it",
+        "Begin with the exact sensor, acquisition electronics and installed software. Record the device identifier and the mechanical location that the sensor describes. Keep the original channel names, units and coordinate convention with a saved sample. A six-axis display can contain useful information while still leaving the application uncertain about which direction or reference its numbers describe. Connect each channel to the manufacturer's documentation rather than relying on a familiar-looking graph.\n\nAsk the integrator which values are direct sensor outputs and which have already passed through a transformation or compensation stage. Preserve that distinction in the recording. A number displayed at the wrist interface may differ from the number consumed by a downstream controller for a documented reason. The review should make that reason visible, with the relevant configuration revision attached to both observations."
+      ],
+      [
+        "Distinguish bias from calibration",
+        "ATI's capacitive sensor manual describes a bias operation that stores the currently acting readings as a reference and subtracts that reference from later readings. Its instructions also discuss the importance of the conditions present when that reference is collected. This is a model-specific explanation of one operation, not a universal procedure for every force sensor or robot.\n\nKeep the manufacturer's calibration information separate from the application's temporary reference. A zero-looking display does not establish that a measurement chain has been calibrated, that all external loads disappeared, or that a tool model is correct. Ask which operation the installed interface actually performs and where its state is stored. If the answer depends on firmware, a driver or a controller option, keep that dependency in the record. Avoid using one word, such as reset, for several different actions."
+      ],
+      [
+        "Describe what was attached and what was touching",
+        "Record the complete tool assembly present during the reference observation. Include adapters, cables, gripper components and any object carried with the tool. Photograph the configuration so another engineer can distinguish it from an earlier version. A changed bracket or a newly routed cable can make a supposedly repeated condition different from the one described in the previous record.\n\nDocument the intended absence or presence of contact and how the team established that condition. Do not assume that an object-free gripper means that the entire assembly is free from external influence. Keep support fixtures, nearby equipment and the robot pose visible in the experiment description. The purpose is to give the supplier enough context to interpret a result, without inventing a universal pose or a general method of cancelling gravity."
+      ],
+      [
+        "Preserve before-and-after evidence",
+        "Plan the comparison with the responsible integrator using the robot manufacturer's supported commissioning conditions. Save observations before and after the approved reference operation, together with the tool identity, software settings and event time. Keep any raw or uncompensated values that the supported interface makes available. A screenshot showing six zeros is much less informative when the preceding condition and processing state have been lost.\n\nRecord interventions, interruptions and unexpected status messages rather than repeatedly applying an operation until the display looks convenient. Explain what changed between the two observations and what remained fixed. If several configuration changes were necessary, describe the result as a comparison between complete configurations. The evidence should support a specific question about the installed measurement path, rather than claiming that a single successful reset validates an entire force-controlled task."
+      ],
+      [
+        "Treat a changed tool or pose as a review question",
+        "Robotiq's official FT300S guidance describes the zero operation as an additional temporary offset and discusses its use in the context of a particular application. This reinforces the need to identify the reference state, without transferring that product's operating instructions to unrelated hardware. Use the exact applicable manual and the integration team's accepted procedure.\n\nAsk what the application expects after a tool exchange, restart or service event. Identify which settings persist and which must be established through a supported initialization process. A reference captured with one assembly should not silently become evidence for a different assembly. If the team observes an unexplained change after movement or reconnection, preserve the sequence and ask the supplier what additional information is needed. Do not label every difference as sensor drift before reviewing the mechanical and software configuration."
+      ],
+      [
+        "Make the reference part of the maintained configuration",
+        "Finish with a compact record containing the sensor identity, calibration reference, temporary offset state, tool configuration and representative observations. State the conclusion at the level supported by the comparison. Perhaps the application can reproduce a documented reference condition; perhaps a missing driver definition still prevents a useful interpretation. Both outcomes are valuable when the remaining uncertainty is explicit.\n\nDefine which accepted changes require another review, including replacement sensors, repaired tooling, new adapters, revised firmware and changed compensation settings. Preserve previous records when approving a revision. During purchasing, request the documentation and support information needed to reproduce the proposed measurement path, not merely the sensor part number. This connects procurement to the actual application and helps the next engineer understand what a force or torque value means before using it to make a decision."
+      ]
+    ],
+    "checklist": [
+      "Identify the exact sensor, interface and processing stages.",
+      "Keep calibration information separate from temporary bias state.",
+      "Record the complete tool and contact condition.",
+      "Preserve observations before and after an approved reference operation.",
+      "Review reference assumptions after accepted configuration changes."
+    ],
+    "sources": [
+      [
+        "ATI: capacitive force-torque sensor manual",
+        "https://www.ati-ia.com/app_content/documents/9610-05-Capacitive%206-Axis%20Force%20Sensor.pdf"
+      ],
+      [
+        "Robotiq: FT300S operation and calibration",
+        "https://blog.robotiq.com/knowledge/operation-and-calibration-of-the-ft-300s-5-1736280819067"
+      ]
+    ],
+    "reviewNote": "Prepared and references reviewed: 27 November 2026. This original practical guide does not report an independent hardware test. Follow exact product and robot procedures for calibration, bias and commissioning."
+  },
+  {
     "slug": "joint-encoder-feedback-after-integration",
     "date": "2026-11-24",
     "updated": "2026-11-24",

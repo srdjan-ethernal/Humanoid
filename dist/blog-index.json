@@ -1,5 +1,14 @@
 [
   {
+    "title": "The display reads zero. What became the reference?",
+    "slug": "force-torque-reference-records-for-humanoid-robots",
+    "date": "2026-11-27",
+    "category": "Components",
+    "words": 947,
+    "updated": "2026-11-27",
+    "originalImages": 2
+  },
+  {
     "title": "The joint reports a position. Which position is it?",
     "slug": "joint-encoder-feedback-after-integration",
     "date": "2026-11-24",

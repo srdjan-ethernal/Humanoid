@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-08",
+  "prepared": "2026-11-27",
+  "slug": "force-torque-reference-records-for-humanoid-robots",
+  "mode": "built-in imagegen",
+  "images": [
+    {
+      "file": "C:\\Users\\Srdjan\\Documents\\Codex\\2026-10-24\\hoc\\work\\nov27images\\force-torque-reference-records-for-humanoid-robots-01.png",
+      "source": "C:\\Users\\Srdjan\\.codex\\generated_images\\01a21c05-79ba-75c3-a65f-bf9735db180e\\exec-6a3ec301-d33d-438c-bdf9-06400dba03f0.png",
+      "alt": "An engineer reviews force-torque traces beside a fictional humanoid wrist sensor and open gripper.",
+      "caption": "AI-generated editorial concept. Fictional humanoid hardware illustrates a force-torque reference review.",
+      "prompt": "Photoreal wide fictional humanoid wrist force torque sensor and engineer reviewing traces, open gripper without contact, warm laboratory, no text or logos."
+    },
+    {
+      "file": "C:\\Users\\Srdjan\\Documents\\Codex\\2026-10-24\\hoc\\work\\nov27images\\force-torque-reference-records-for-humanoid-robots-02.png",
+      "source": "C:\\Users\\Srdjan\\.codex\\generated_images\\01a21c05-79ba-75c3-a65f-bf9735db180e\\exec-95d2f83b-68be-4f23-98ec-192361bd4814.png",
+      "alt": "A fictional wrist force-torque transducer is held in a laboratory fixture beside a separate reference object.",
+      "caption": "AI-generated editorial concept. Fictional sensor hardware; no commercial compatibility or measured result is implied.",
+      "prompt": "Photoreal macro fictional humanoid wrist force torque sensor in fixture, separate reference mass, warm light, no text or logos."
+    }
+  ]
+}

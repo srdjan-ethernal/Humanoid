@@ -494,6 +494,22 @@
         "caption": "AI-generated editorial concept. Fictional encoder hardware and a reference fixture; no commercial compatibility or measured performance is implied.",
         "prompt": "Use case: photorealistic-natural. Second distinct premium robotics editorial photograph, wide 16:9 landscape. Macro three-quarter view of a fictional humanoid knee or elbow joint securely mounted on a graphite laboratory fixture. The ivory shell is partly removed to reveal a beautifully machined circular encoder ring, a tiny noncontact readhead and a restrained cable connector, with clearly plausible scale and precision mounting features. An unmarked mechanical reference block sits beside the joint; a complete ivory humanoid torso is softly blurred in the distant background. No people or hands near the mechanism. Warm side light, cool laboratory fill, rich graphite palette and subtle lime status accent, tactile metal machining marks, realistic optics and cabling, high-end macro product photography, 85mm lens, shallow depth of field. Fictional conceptual equipment rather than a recognizable commercial encoder. No text, labels, numbers, logos, watermark, holograms, glowing rings or science-fiction effects."
       }
+    ],
+    "force-torque-reference-records-for-humanoid-robots": [
+      {
+        "file": "C:\\Users\\Srdjan\\Documents\\Codex\\2026-10-24\\hoc\\work\\nov27images\\force-torque-reference-records-for-humanoid-robots-01.png",
+        "source": "C:\\Users\\Srdjan\\.codex\\generated_images\\01a21c05-79ba-75c3-a65f-bf9735db180e\\exec-6a3ec301-d33d-438c-bdf9-06400dba03f0.png",
+        "alt": "An engineer reviews force-torque traces beside a fictional humanoid wrist sensor and open gripper.",
+        "caption": "AI-generated editorial concept. Fictional humanoid hardware illustrates a force-torque reference review.",
+        "prompt": "Photoreal wide fictional humanoid wrist force torque sensor and engineer reviewing traces, open gripper without contact, warm laboratory, no text or logos."
+      },
+      {
+        "file": "C:\\Users\\Srdjan\\Documents\\Codex\\2026-10-24\\hoc\\work\\nov27images\\force-torque-reference-records-for-humanoid-robots-02.png",
+        "source": "C:\\Users\\Srdjan\\.codex\\generated_images\\01a21c05-79ba-75c3-a65f-bf9735db180e\\exec-95d2f83b-68be-4f23-98ec-192361bd4814.png",
+        "alt": "A fictional wrist force-torque transducer is held in a laboratory fixture beside a separate reference object.",
+        "caption": "AI-generated editorial concept. Fictional sensor hardware; no commercial compatibility or measured result is implied.",
+        "prompt": "Photoreal macro fictional humanoid wrist force torque sensor in fixture, separate reference mass, warm light, no text or logos."
+      }
     ]
   }
 }

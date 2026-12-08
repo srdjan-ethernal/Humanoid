@@ -285,14 +285,15 @@
       "https://docs.robotis.com/docs/systems/openmanipulator_x/overview/",
       "https://github.com/ROBOTIS-GIT/open_manipulator",
       "https://robotis.us/products/openrb-150-starter-kit",
-      "https://docs.robotis.com/docs/parts/controller/openrb-150/"
+      "https://docs.robotis.com/docs/parts/controller/openrb-150/",
+      "https://docs.robotis.com/docs/systems/hx_friends/"
     ],
     "checked_date": "2026-10-24",
     "price": null,
     "id": 17,
     "directory_category": "Robots",
     "supplier_type": "Robot manufacturer",
-    "link_checked_date": "2026-11-13"
+    "link_checked_date": "2026-12-08"
   },
   {
     "company": "Rainbow Robotics",
