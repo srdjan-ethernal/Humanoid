@@ -16,7 +16,7 @@ Open http://127.0.0.1:4173. The server binds to localhost by default; use the `P
 
 - `dist/index.html`: marketplace, product filters, favorites, comparison, and browser-local draft listings.
 - `dist/manufacturers.html`: searchable directory of 200 manufacturer entries, with CSV export.
-- `dist/blog.html` and `dist/blog/`: journal and 24 standalone English articles.
+- `dist/blog.html` and `dist/blog/`: journal and 25 standalone English articles.
 - `dist/catalog.js`: shared manufacturer directory and 122 product/platform records.
 - `dist/manufacturers.json`: source-linked directory, including review dates and evidence notes.
 - `dist/blog-index.json`: article index and editorial archive dates.

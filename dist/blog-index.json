@@ -1,5 +1,14 @@
 [
   {
+    "title": "The drive connects. Does the controller understand it?",
+    "slug": "joint-drive-interface-configuration-records",
+    "date": "2026-12-11",
+    "category": "Components",
+    "words": 1069,
+    "updated": "2026-12-11",
+    "originalImages": 2
+  },
+  {
     "title": "The display reads zero. What became the reference?",
     "slug": "force-torque-reference-records-for-humanoid-robots",
     "date": "2026-11-27",

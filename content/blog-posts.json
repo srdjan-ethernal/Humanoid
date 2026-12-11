@@ -1,5 +1,70 @@
 [
   {
+    "slug": "joint-drive-interface-configuration-records",
+    "date": "2026-12-11",
+    "updated": "2026-12-11",
+    "category": "Components",
+    "title": "The drive connects. Does the controller understand it?",
+    "excerpt": "Choose a joint drive with an explicit interface contract: hardware identity, firmware, operating mode, command meaning and a configuration record that survives replacement.",
+    "image": "assets/journal/joint-drive-interface-configuration-records-01-premium.webp",
+    "imageClass": "premium-art",
+    "imageAlt": "An engineer reviews a fictional humanoid knee joint and disconnected motor drive module at a laboratory bench.",
+    "imageCaption": "AI-generated editorial concept. Fictional hardware illustrates a motor drive configuration review; no commercial compatibility is implied.",
+    "inlineImage": "assets/journal/joint-drive-interface-configuration-records-02-premium.webp",
+    "inlineAlt": "A fictional compact motor drive module and disconnected connector harness rest beside an engineering record.",
+    "inlineCaption": "AI-generated editorial concept. Fictional controller hardware and wiring; no measured performance or commercial product is depicted.",
+    "takeaway": "A recognized network device is only the beginning. Purchase and maintain the drive, firmware, device description and controller configuration as one documented interface.",
+    "intro": "A replacement joint drive appears in the controller’s device list. Its indicator looks normal, and the commissioning software can read a name. That is encouraging, but it leaves the important purchasing question unanswered: does the installed controller interpret this exact drive as the application expects? For a humanoid project, the useful deliverable is an interface agreement that can be checked again after service. This guide proposes a documentation and acceptance workflow. It does not specify motor tuning, register writes or procedures for enabling physical motion.",
+    "sections": [
+      [
+        "Start with the command the application actually needs",
+        "Describe the application’s intended exchange before comparing communication labels. Ask the controls team which command quantities it sends, which feedback it consumes and which device states it monitors. Record the units, scaling, direction convention and update assumptions for each quantity. A purchasing note that says only EtherCAT or CANopen does not explain this agreement. Keep the description readable enough that the mechanical engineer and the software maintainer can identify the same boundary between controller and joint.\n\nSeparate required behavior from attractive optional features. A drive may offer several modes, but the project needs evidence for the chosen mode with the chosen controller. Ask who implements the surrounding control functions and where their configuration lives. Include the accepted interpretation of missing, stale or invalid data in the integration requirements. These are questions for the responsible integrator and supplier, rather than reasons to improvise a generic control policy from a product brochure."
+      ],
+      [
+        "Identify the complete version combination",
+        "Record the drive part number, hardware revision, device identity and firmware version alongside the controller software revision. Keep the applicable manual edition and the device-description file with that record. Synapticon’s official TwinCAT integration guidance explicitly requires an EtherCAT Slave Information file that matches the device firmware. This is a concrete example of why successful device discovery should lead to a version check, rather than a declaration that every implementation carrying the same network name is interchangeable.\n\nAsk the supplier which combinations it supports and how that statement is maintained. A downloaded file called latest is convenient for discovery but weak as a long-term reference. Archive the actual accepted file, its original filename and a checksum in the project’s controlled records. Distinguish a vendor recommendation from a configuration that the team has tested. If an update changes any part of the combination, open a new review instead of silently attaching new evidence to the old acceptance record."
+      ],
+      [
+        "Treat the process-data layout as an agreement",
+        "Write down the command and feedback fields used by the application, together with their meaning and source documentation. For an EtherCAT implementation, ask the integrator to identify the accepted process-data mapping and startup configuration. The aim is a traceable description of the interface the application actually uses. Keep unused capabilities separate so that a future maintainer cannot mistake a catalog feature for a field that was present in the accepted exchange.\n\nA manufacturer’s firmware specification is useful evidence at this stage. For example, maxon’s IDX specification documents operating modes, communication and an object dictionary as separate subjects. Use that structure to ask precise questions about a selected product, without assuming that its entries or behavior transfer to another drive. Link each application field to the relevant documentation and configuration revision. A short table maintained by the project can make a supplier conversation far more productive than a screenshot of a connected-device list."
+      ],
+      [
+        "Keep configuration identity separate from a copied file",
+        "A saved parameter file is valuable, but its existence does not prove that it belongs on every physically similar joint. Synapticon’s configuration documentation notes that its user configuration can contain motor-specific parameters, including commutation offset or cogging compensation. That product-specific warning supports a general purchasing question: which records describe the reusable interface, and which belong to one individual motor-drive assembly? Obtain the supplier’s answer before treating a backup as a replacement procedure.\n\nGive each accepted assembly a clear identity and connect it to the correct configuration record. Keep the export date, exporting tool version, originating device and intended destination visible. Ask which values persist after restart and which are established by the controller during initialization. Maintain the approved restoration procedure separately from the backup itself. This helps a service team recognize that a familiar filename is evidence to review, not automatic permission to write parameters into a different mechanism."
+      ],
+      [
+        "Agree on acceptance evidence before ordering",
+        "Define a small set of observations that will establish whether the proposed combination meets the project’s interface requirements. Begin with documentation and supported diagnostic access, then plan any physical commissioning with the responsible integrator under the manufacturer’s procedures. Keep the accepted mode, command interpretation, feedback fields and relevant device states attached to the resulting evidence. There is no universal cycle time, test motion or tuning value that can be selected responsibly from the communication label alone.\n\nRecord what the comparison demonstrates and what it leaves unresolved. Reading a device identity can confirm one part of the connection while leaving command scaling unexamined. A successful application trial may still leave restart behavior or replacement support undocumented. Preserve those distinctions when making the purchasing decision. If a supplier cannot yet provide a required document or supported controller combination, describe that gap explicitly rather than substituting an optimistic compatibility claim for missing evidence."
+      ],
+      [
+        "Make replacement a controlled comparison",
+        "End with a compact interface package: accepted hardware and firmware identities, device descriptions, controller revision, selected mode, mapping record, configuration provenance and acceptance evidence. Assign an owner who can keep the package current. Include a change log explaining why each revision was accepted. The package should let a new engineer understand the configuration without depending on the memory of the person who first made the joint appear online.\n\nRevisit the agreement after an approved firmware update, controller migration, drive replacement or changed command mode. Compare the proposed combination with the recorded baseline and retain the earlier evidence. Ask the supplier what additional validation the change requires for that exact product and application. This turns drive procurement into a maintainable integration decision: the team buys documented access to the behavior it needs, together with enough information to recognize when that behavior must be checked again."
+      ]
+    ],
+    "checklist": [
+      "Define command quantities, feedback meaning and required operating mode.",
+      "Record exact drive hardware, firmware, controller and device-description versions.",
+      "Keep process-data mapping and startup configuration with acceptance evidence.",
+      "Distinguish reusable interface settings from assembly-specific parameters.",
+      "Review the interface agreement after accepted software or hardware changes."
+    ],
+    "sources": [
+      [
+        "Synapticon: EtherCAT devices with TwinCAT",
+        "https://doc.synapticon.com/node/applicatio_notes/using_ethercat_with_twincat.htm"
+      ],
+      [
+        "Synapticon: saving and restoring configurations",
+        "https://doc.synapticon.com/node/sw5.1/device_info/save_restore_config.html"
+      ],
+      [
+        "maxon: IDX firmware specification",
+        "https://www.maxongroup.com/medias/sys_master/root/9444047847454/IDX-Firmware-Specification-En.pdf"
+      ]
+    ],
+    "reviewNote": "Prepared and references reviewed: 11 December 2026. This original editorial workflow does not report an independent hardware test. Use the exact manufacturer and integrator procedures for configuration changes and commissioning."
+  },
+  {
     "slug": "force-torque-reference-records-for-humanoid-robots",
     "date": "2026-11-27",
     "updated": "2026-11-27",

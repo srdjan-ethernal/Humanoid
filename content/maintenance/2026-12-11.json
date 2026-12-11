@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-11",
+  "articleSlug": "joint-drive-interface-configuration-records",
+  "title": "The drive connects. Does the controller understand it?",
+  "englishWords": 1069,
+  "originalImages": 2,
+  "languages": [
+    "en",
+    "sr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "zh",
+    "ja"
+  ],
+  "translationMethod": "model-only",
+  "newOfficialLinks": [
+    "https://doc.synapticon.com/node/applicatio_notes/using_ethercat_with_twincat.htm",
+    "https://doc.synapticon.com/node/sw5.1/device_info/save_restore_config.html",
+    "https://www.maxongroup.com/medias/sys_master/root/9444047847454/IDX-Firmware-Specification-En.pdf",
+    "https://docs.robotis.com/docs/software/dynamixel_wizard_cli/script_mode/"
+  ],
+  "newCatalogResource": "ROBOTIS DYNAMIXEL Wizard CLI script-mode documentation",
+  "correctedLinks": [],
+  "linkAudit": {
+    "existing": 243,
+    "reachable": 220,
+    "unconfirmed": 23,
+    "newLinksReachable": 4,
+    "removed": 0
+  },
+  "catalogRecords": 122,
+  "suppliers": 200,
+  "checks": [
+    "exactly one new article; all24old posts preserved",
+    "full seven-locale coverage and location/manual/cache checks passed",
+    "category/search/translated search/priced filters passed",
+    "desktop and390px mobile article inspected; no horizontal overflow",
+    "both original1672px images loaded; alt/captions matched actual scenes",
+    "translated blog search returns one article"
+  ],
+  "publication": "Validated for main push, GitHub Pages and existing owner-private Sites."
+}

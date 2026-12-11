@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "results": [
+    {
+      "url": "https://doc.synapticon.com/node/applicatio_notes/using_ethercat_with_twincat.htm",
+      "status": 200,
+      "finalUrl": "https://doc.synapticon.com/node/applicatio_notes/using_ethercat_with_twincat.htm"
+    },
+    {
+      "url": "https://doc.synapticon.com/node/sw5.1/device_info/save_restore_config.html",
+      "status": 200,
+      "finalUrl": "https://doc.synapticon.com/node/sw5.1/device_info/save_restore_config.html"
+    },
+    {
+      "url": "https://www.maxongroup.com/medias/sys_master/root/9444047847454/IDX-Firmware-Specification-En.pdf",
+      "status": 200,
+      "finalUrl": "https://www.maxongroup.com/medias/sys_master/root/9444047847454/IDX-Firmware-Specification-En.pdf"
+    },
+    {
+      "url": "https://docs.robotis.com/docs/software/dynamixel_wizard_cli/script_mode/",
+      "status": 200,
+      "finalUrl": "https://docs.robotis.com/docs/software/dynamixel_wizard_cli/script_mode/"
+    }
+  ]
+}
