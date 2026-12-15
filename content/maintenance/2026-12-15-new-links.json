@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "results": [
+    {
+      "url": "https://docs.stereolabs.com/docs/development/zed-sdk/modules/depth-sensing/depth-settings",
+      "status": 200,
+      "finalUrl": "https://docs.stereolabs.com/docs/development/zed-sdk/modules/depth-sensing/depth-settings"
+    },
+    {
+      "url": "https://www.realsenseai.com/stereo-depth/",
+      "status": 200,
+      "finalUrl": "https://www.realsenseai.com/stereo-depth/"
+    },
+    {
+      "url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-2/",
+      "status": 200,
+      "finalUrl": "https://www.orbbec.com/products/stereo-vision-camera/gemini-2/"
+    },
+    {
+      "url": "https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth",
+      "status": 200,
+      "finalUrl": "https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth"
+    }
+  ]
+}

@@ -3143,14 +3143,16 @@
     "focus": "Robot perception & integration",
     "evidence_notes": "USB stereo depth device with onboard RVC2 processing and infrared illumination.",
     "source_urls": [
-      "https://docs.luxonis.com/hardware/products/OAK-D%20Pro"
+      "https://docs.luxonis.com/hardware/products/OAK-D%20Pro",
+      "https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth"
     ],
     "checked_date": "2026-10-25",
     "price": null,
     "supplier_type": "Components",
     "component_category": "vision",
     "id": 169,
-    "directory_category": "Parts"
+    "directory_category": "Parts",
+    "link_checked_date": "2026-12-15"
   },
   {
     "company": "Basler",

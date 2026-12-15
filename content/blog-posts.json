@@ -1,5 +1,70 @@
 [
   {
+    "slug": "depth-camera-workspace-coverage",
+    "date": "2026-12-15",
+    "updated": "2026-12-15",
+    "category": "Components",
+    "title": "The camera has range. Does it cover the work?",
+    "excerpt": "Select a depth camera around the near working surface, actual field of view, mounting constraints and representative evidence from the scene the robot must observe.",
+    "image": "assets/journal/depth-camera-workspace-coverage-01-premium.webp",
+    "imageClass": "premium-art",
+    "imageAlt": "An engineer reviews a fictional humanoid with a chest-mounted depth camera beside a box and cup on a laboratory bench.",
+    "imageCaption": "AI-generated editorial concept. Fictional humanoid and camera hardware illustrate a workspace review; no commercial compatibility or measured result is implied.",
+    "inlineImage": "assets/journal/depth-camera-workspace-coverage-02-premium.webp",
+    "inlineAlt": "A fictional dual-lens depth camera on an adjustable bench mount faces a box with a cup partially hidden behind it.",
+    "inlineCaption": "AI-generated editorial concept. Fictional camera hardware and objects illustrate viewing geometry and occlusion, without depicting a measured depth map.",
+    "takeaway": "Choose the camera for the observation the task needs, with a documented installation and representative scene evidence that can be reviewed after changes.",
+    "intro": "A depth camera can see across a room and still be a poor choice for the place where a humanoid must handle an object. The nearest working surface, the edges of the view and the robot’s own hands can matter more than an impressive headline range. This guide proposes a practical selection record for an integration team buying a camera or development kit. It focuses on workspace coverage and evidence, rather than camera-to-hand calibration or sensor timing.",
+    "sections": [
+      [
+        "Define the scene before selecting the sensor",
+        "Begin with a drawing of the task volume rather than a camera shortlist. Mark the nearest place where an object must be observed, the farthest useful surface and the places where the hands enter the view. Include the table edge, container walls and any fixture that remains in the cell. Record which surfaces matter to the application and which only provide background. A camera can produce an attractive overview while omitting the small region where the next grasp actually begins.\n\nDescribe the observation the software needs in ordinary language. Perhaps it must distinguish the front rim of a bin from its contents, or retain a useful view of a part as a hand approaches. Attach representative object dimensions and expected placements. Keep these requirements separate from claims about autonomous performance. The purchasing conversation becomes clearer when the supplier can inspect a specific scene and a documented observation requirement instead of an abstract request for a humanoid camera."
+      ],
+      [
+        "Treat minimum distance as a working constraint",
+        "A published maximum range is only one boundary. Ask for the applicable minimum depth distance for the exact model, resolution and processing configuration. Stereolabs documents minimum and maximum depth settings and separates ranges by camera model. Use that documentation to frame a product-specific question, not to transfer one camera’s limits to another. Keep the selected settings and software version with any comparison images.\n\nMeasure the proposed distance from the camera to the closest required surface in the actual mounting arrangement. Include the camera housing, protective window and the position of a carried object. A wrist installation can bring an object much closer than a head installation does. Ask the integrator what the application does when the required surface falls outside the supported observation region. Do not treat a software range setting as proof that a nearer surface has become measurable. Preserve the gap as a selection issue until representative evidence resolves it."
+      ],
+      [
+        "Compare coverage at the distance that matters",
+        "Field of view describes an angle, while the task occupies a physical volume. Compare the proposed view at the near working surface and at the far one. Check both horizontal and vertical coverage, and distinguish the depth view from a color image that may have different geometry. Keep the intended image dimensions and crop visible in the comparison. A wide scene in a marketing photograph does not establish that every required location will provide useful depth.\n\nRealSense presents several stereo camera families with different viewing and application emphases, while Orbbec publishes model-specific Gemini product information. These official resources are useful starting points for comparing designs. They do not establish compatibility with a particular humanoid. Ask the supplier to explain the relevant specifications for the selected operating configuration, then compare those specifications with the team’s scene drawing. Record unresolved edge regions explicitly rather than rounding the entire task volume into a simple covered or uncovered label."
+      ],
+      [
+        "Review the view with the robot in it",
+        "Place a representation of the robot’s arms, hands and carried objects into the scene review. A clear empty workspace can become obstructed during the useful part of a task. Consider container rims, neighboring equipment and the robot’s own structure. Ask which observation must remain available during each important stage and which can be acquired beforehand. This turns occlusion into a concrete application question without assuming that another camera automatically solves it.\n\nReview candidate mounting locations with mechanical and perception engineers together. Preserve the proposed bracket position and orientation, the cable path and the access needed to clean or replace the device. A mount that is convenient to install may leave the lens exposed to contact or make maintenance disturb its position. Keep these physical considerations with the selection record. Coordinate calibration remains a separate integration activity; the decision here is whether the proposed installation can see the required scene in the first place."
+      ],
+      [
+        "Build a representative scene record",
+        "Request example observations using the objects and surroundings that the project actually expects. Include ordinary variation in placement, lighting and background, together with surfaces that the team considers difficult. Document what was present instead of describing a single successful image as typical. Save the color view, available depth representation and relevant validity information through supported tools, alongside the exact configuration used to produce them.\n\nKeep the observation and the application conclusion separate. A visually smooth depth image may still omit the edge or small feature required by the task. Ask the perception team to define an evidence review that addresses that requirement and explains what remains uncertain. This article does not prescribe a universal accuracy threshold or acceptance motion. Those decisions belong to the responsible project team using product documentation and a suitable integration process. The useful purchasing outcome is an understandable comparison, including limitations, rather than a reassuring screenshot."
+      ],
+      [
+        "Buy the installation and its evidence together",
+        "Finish the shortlist with a compact package for each candidate: model identity, documented operating configuration, nearest and farthest required observations, coverage drawing, proposed mount and representative scene results. Include required computing resources, supported software and the documented connection method as questions to confirm with the supplier. Avoid substituting a similar connector or a familiar software name for evidence that the selected combination is supported.\n\nRecord why the team accepted the candidate and which changes would reopen the review. A new gripper, deeper container, moved camera, protective window or different processing mode may alter the observation on which the decision depended. Retain the earlier scene record when approving a change. This makes a depth camera purchase maintainable: the next engineer can see what the system was expected to observe, what evidence supported that expectation and where a fresh comparison is needed before extending the application."
+      ]
+    ],
+    "checklist": [
+      "Draw the required task volume and nearest observation surface.",
+      "Confirm model-specific depth range and configuration.",
+      "Compare depth coverage at the actual working distances.",
+      "Review occlusion with robot hands and carried objects present.",
+      "Retain representative scene evidence and mounting records."
+    ],
+    "sources": [
+      [
+        "Stereolabs: depth settings and range",
+        "https://docs.stereolabs.com/docs/development/zed-sdk/modules/depth-sensing/depth-settings"
+      ],
+      [
+        "RealSense: stereo depth camera families",
+        "https://www.realsenseai.com/stereo-depth/"
+      ],
+      [
+        "Orbbec: Gemini 2 product information",
+        "https://www.orbbec.com/products/stereo-vision-camera/gemini-2/"
+      ]
+    ],
+    "reviewNote": "Prepared and references reviewed: 15 December 2026. This original editorial guide does not report an independent hardware test. Confirm exact specifications and integration procedures with the manufacturer."
+  },
+  {
     "slug": "joint-drive-interface-configuration-records",
     "date": "2026-12-11",
     "updated": "2026-12-11",

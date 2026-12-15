@@ -526,6 +526,22 @@
         "alt": "A fictional compact motor drive module and disconnected connector harness rest beside an engineering record.",
         "caption": "AI-generated editorial concept. Fictional controller hardware and wiring; no measured performance or commercial product is depicted."
       }
+    ],
+    "depth-camera-workspace-coverage": [
+      {
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a278b8-6d97-7641-b3b5-430d361838b4/exec-783594f7-273c-4532-95c5-5c47ec39c6dd.png",
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/dec15images/01.png",
+        "prompt": "Premium editorial photoreal documentary photograph landscape16:9, sophisticated robotics laboratory warm natural window daylight. Fictional ivory and graphite humanoid upper body resting at clean workbench with small unbranded stereo depth camera mounted on chest facing a plain cardboard box and matte ceramic cup. Engineer in understated dark shirt reviewing physical arrangement, thoughtful natural pose. Believable mechanical details, tactile brushed aluminum and polymer, realistic optics. Wide contextual composition, shallow depth of field, high end magazine photography. No readable text, logos, overlays, laser beams, diagrams, watermark or sci fi glow. Original fictional AI conceptual scene, not commercial product.",
+        "alt": "An engineer reviews a fictional humanoid with a chest-mounted depth camera beside a box and cup on a laboratory bench.",
+        "caption": "AI-generated editorial concept. Fictional humanoid and camera hardware illustrate a workspace review; no commercial compatibility or measured result is implied."
+      },
+      {
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a278b8-6d97-7641-b3b5-430d361838b4/exec-959f7a0a-5573-451a-b998-5940cc430f43.png",
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/dec15images/02.png",
+        "prompt": "Premium photoreal editorial macro photograph landscape16:9, separate original scene in sophisticated warm daylight robotics lab. Fictional unbranded compact dual lens stereo depth camera on adjustable brushed aluminum bench mount in near foreground, camera angled toward plain cardboard box and matte ceramic cup partially hidden behind the box further along bench. Three quarter side view showing realistic glass lenses and precise mounting hardware, restrained graphite polymer camera housing. Tactile surfaces, coherent geometry, professional documentary product photography with gentle shallow depth of field, natural warm shadows. No humans necessary. No text logos watermarks overlays laser beams holograms diagrams. Fictional conceptual hardware, not existing commercial product.",
+        "alt": "A fictional dual-lens depth camera on an adjustable bench mount faces a box with a cup partially hidden behind it.",
+        "caption": "AI-generated editorial concept. Fictional camera hardware and objects illustrate viewing geometry and occlusion, without depicting a measured depth map."
+      }
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-15",
+  "articleSlug": "depth-camera-workspace-coverage",
+  "title": "The camera has range. Does it cover the work?",
+  "englishWords": 1027,
+  "originalImages": 2,
+  "languages": [
+    "en",
+    "sr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "zh",
+    "ja"
+  ],
+  "translationMethod": "model-only",
+  "newOfficialLinks": [
+    "https://docs.stereolabs.com/docs/development/zed-sdk/modules/depth-sensing/depth-settings",
+    "https://www.realsenseai.com/stereo-depth/",
+    "https://www.orbbec.com/products/stereo-vision-camera/gemini-2/",
+    "https://docs.luxonis.com/hardware/platform/depth/configuring-stereo-depth"
+  ],
+  "newCatalogResource": "Luxonis stereo depth configuration documentation",
+  "correctedLinks": [],
+  "linkAudit": {
+    "existing": 246,
+    "reachable": 218,
+    "unconfirmed": 28,
+    "newLinksReachable": 4,
+    "removed": 0
+  },
+  "catalogRecords": 122,
+  "suppliers": 200,
+  "checks": [
+    "exactly one new article; all25previous posts preserved",
+    "complete seven-locale coverage; country/manual/cache/fallback tests passed",
+    "catalog category/search/translated search/price filters passed",
+    "both original images visually inspected1672x941 and deliveredWebP",
+    "local article/images/indexHTTP200"
+  ],
+  "browserQA": "Unavailable this run: browser inventory empty. Desktop/mobile rendering not visually verified; existing responsive layout unchanged.",
+  "publication": "Validated for main push and GitHub Pages plus existing owner-private Sites publication."
+}
