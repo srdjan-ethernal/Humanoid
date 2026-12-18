@@ -1,5 +1,14 @@
 [
   {
+    "title": "The kit can be built. Can it be repaired?",
+    "slug": "robot-kit-repairability-spare-parts",
+    "date": "2026-12-18",
+    "category": "Components",
+    "words": 1029,
+    "updated": "2026-12-18",
+    "originalImages": 2
+  },
+  {
     "title": "The camera has range. Does it cover the work?",
     "slug": "depth-camera-workspace-coverage",
     "date": "2026-12-15",

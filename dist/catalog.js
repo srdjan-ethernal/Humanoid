@@ -288,14 +288,15 @@ window.HM_DATA = {
         "https://robotis.us/products/openrb-150-starter-kit",
         "https://docs.robotis.com/docs/parts/controller/openrb-150/",
         "https://docs.robotis.com/docs/systems/hx_friends/",
-        "https://docs.robotis.com/docs/software/dynamixel_wizard_cli/script_mode/"
+        "https://docs.robotis.com/docs/software/dynamixel_wizard_cli/script_mode/",
+        "https://docs.robotis.com/docs/edu/engineer/kit1/"
       ],
       "checked_date": "2026-10-24",
       "price": null,
       "id": 17,
       "directory_category": "Robots",
       "supplier_type": "Robot manufacturer",
-      "link_checked_date": "2026-12-11"
+      "link_checked_date": "2026-12-18"
     },
     {
       "company": "Rainbow Robotics",

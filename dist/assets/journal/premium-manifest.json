@@ -542,6 +542,22 @@
         "alt": "A fictional dual-lens depth camera on an adjustable bench mount faces a box with a cup partially hidden behind it.",
         "caption": "AI-generated editorial concept. Fictional camera hardware and objects illustrate viewing geometry and occlusion, without depicting a measured depth map."
       }
+    ],
+    "robot-kit-repairability-spare-parts": [
+      {
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a28843-8f7f-7753-bf69-f36a6b22a4b9/exec-2610ee1e-d055-4072-8f24-906f8d5b2eaa.png",
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/dec18images/01.png",
+        "prompt": "Premium editorial photoreal documentary photograph landscape16:9. Sophisticated warm natural daylight robotics laboratory. Engineer in plain dark shirt inspecting a small fictional ivory and graphite humanoid development robot seated at workbench, separate spare actuator module and organized precision tools nearby. Realistic mechanical joints, believable materials, calm unpowered hardware, natural candid pose. High-end magazine photography, shallow depth of field, nuanced warm shadows. No logos, readable text, branding, diagrams, overlay, watermark or sci-fi glow. Original fictional AI conceptual hardware, not commercial product.",
+        "alt": "An engineer inspects a fictional seated humanoid development robot beside a spare actuator and organized tools.",
+        "caption": "AI-generated editorial concept. Fictional robot hardware illustrates a repairability review; no commercial repair procedure is depicted."
+      },
+      {
+        "source": "C:/Users/Srdjan/.codex/generated_images/01a28843-8f7f-7753-bf69-f36a6b22a4b9/exec-ae6fb7c5-1a37-44af-adbd-1f77012a9c0f.png",
+        "file": "C:/Users/Srdjan/Documents/Codex/2026-10-24/hoc/work/dec18images/02.png",
+        "prompt": "Premium editorial photoreal macro still life landscape16:9, warm daylight sophisticated robotics laboratory. A separated fictional compact humanoid actuator module, machined aluminum bracket and neatly organized fasteners in shallow metal organizer tray beside a resting fictional humanoid forearm. Disconnected unpowered parts, realistic interface geometry, tactile brushed metal and graphite polymer, precise convincing screws, clean workbench, high-end magazine documentary product photography, shallow depth of field and rich natural shadows. No humans necessary, no branding, readable text, logos, watermark, overlay, diagrams, artificial glow. Original fictional AI conceptual hardware, no commercial compatibility implication.",
+        "alt": "A fictional actuator, machined bracket and organized fasteners lie beside a detached humanoid forearm.",
+        "caption": "AI-generated editorial concept. Fictional spare parts illustrate component identification, without implying compatibility or measured results."
+      }
     ]
   }
 }

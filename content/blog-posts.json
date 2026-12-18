@@ -1,5 +1,70 @@
 [
   {
+    "slug": "robot-kit-repairability-spare-parts",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "category": "Components",
+    "title": "The kit can be built. Can it be repaired?",
+    "excerpt": "Evaluate a robot development kit through its replacement parts, hardware revisions, mechanical records and the support evidence needed to return it to useful work.",
+    "image": "assets/journal/robot-kit-repairability-spare-parts-01-premium.webp",
+    "imageClass": "premium-art",
+    "imageAlt": "An engineer inspects a fictional seated humanoid development robot beside a spare actuator and organized tools.",
+    "imageCaption": "AI-generated editorial concept. Fictional robot hardware illustrates a repairability review; no commercial repair procedure is depicted.",
+    "inlineImage": "assets/journal/robot-kit-repairability-spare-parts-02-premium.webp",
+    "inlineAlt": "A fictional actuator, machined bracket and organized fasteners lie beside a detached humanoid forearm.",
+    "inlineCaption": "AI-generated editorial concept. Fictional spare parts illustrate component identification, without implying compatibility or measured results.",
+    "takeaway": "Buy a documented path back to useful operation, with exact replacement identities and evidence that the project can maintain the assembled kit.",
+    "intro": "A development kit arrives with an appealing assembly guide and enough parts for a first demonstration. The harder purchasing question comes later: what happens when one joint needs service during a research project? Repairability deserves its own selection record. It connects the mechanical design, replacement components, tools and supplier support that a team will need after the initial build. This guide proposes a practical procurement review for humanoid kits and related manipulation platforms. It does not provide instructions for repairing an energized robot or substituting undocumented components.",
+    "sections": [
+      [
+        "Start with a service scenario",
+        "Choose a realistic interruption before asking for a spare-parts quotation. Perhaps a joint module stops responding, a bracket is damaged during transport or a connector needs replacement after repeated development work. Describe the affected assembly and the observations available to the team. Ask what information the supplier needs to distinguish a replaceable component from a fault that requires factory service. Keep that answer with the purchasing record. A kit that can be assembled once is not automatically a platform that a small laboratory can maintain.\n\nIdentify who will make the service decision and who is permitted to carry it out. A student group, a research engineer and a commercial integration team may have different tools and support arrangements. Record the work that can be done locally, the work that must be returned and the questions still awaiting a supplier answer. This makes serviceability a concrete project requirement rather than a reassuring phrase in a brochure."
+      ],
+      [
+        "Identify replacements beyond the product family",
+        "Ask for the exact identity of each proposed replacement actuator, cable and structural component. Include the relevant hardware revision and its location in the assembled robot. A familiar product family name may conceal different interfaces, gearing, connectors or mounting details. Ask the supplier to confirm the selected replacement for the particular assembly instead of treating a similar appearance as evidence of interchangeability. Keep that confirmation distinct from a general catalog description.\n\nROBOTIS provides dedicated OP3 platform documentation alongside its actuator documentation. That structure is a useful reminder to review both the assembled platform and its individual components. It does not establish that a separately purchased actuator is ready to install in every robot. Ask which accessories, configuration records and approved commissioning activities accompany a replacement. Preserve any requirement for supplier service before committing to a local spare inventory."
+      ],
+      [
+        "Keep mechanical records tied to the delivered revision",
+        "Request the mechanical information needed to identify and maintain the delivered assembly. Ask which drawings, assembly references and parts lists correspond to its revision, and which files are merely illustrative. If the supplier publishes CAD, record the version and intended purpose. Pollen Robotics provides hardware guidance and a route to CAD files in its Reachy 2 documentation, while explicitly distinguishing that documentation from older robot generations. Use that distinction when checking the generation of a proposed purchase.\n\nA downloadable model is valuable without proving that every component can be manufactured or replaced locally. Confirm applicable permissions, material requirements and supplier restrictions for any proposed use. Keep the accepted bill of materials and assembly references together, including fastener and accessory identities where documented. If a new bracket or revised housing arrives, ask what changed before attaching the old maintenance record to the new hardware."
+      ],
+      [
+        "Review access and tools before filling the shelf",
+        "Have the responsible engineer review the supported access needed for the likely service scenario. Ask whether covers, neighboring joints or cable routing affect removal and inspection. Identify special tools and fixtures through the applicable manufacturer procedure. Include the workspace needed to support the assembly and preserve its identity during service. A replacement part on a shelf is less useful when the team lacks the documented equipment or access needed to install it.\n\nKeep this review separate from an improvised disassembly experiment. Request the approved procedure and discuss it with the supplier before assuming that visible screws define the service boundary. Note which seals, adjustments or checks require qualified support. For a development kit, include the practical burden of documenting changes made by several contributors. Tool access should support a maintainable workflow, with clear ownership of the records that explain what is currently installed."
+      ],
+      [
+        "Ask support to demonstrate the information path",
+        "Evaluate the support route using a specific question about the candidate kit. Ask which identifiers, photographs, status information and purchase details are required for a service request. Record the actual contact route and any stated regional conditions. Do not turn an unanswered message into a claim that support does not exist; preserve the uncertainty and follow up through an official channel. Avoid promising response times that the supplier has not confirmed.\n\nTrossen Robotics maintains a dedicated documentation collection for its Interbotix X-Series arms, with model references, hardware information and troubleshooting, and distinguishes it from documentation for other product lines. That organization helps a buyer locate the correct evidence. It does not promise a particular repair outcome. Ask the supplier which documentation and support route apply to the exact model being considered, including any separately purchased components."
+      ],
+      [
+        "Plan spares around a maintainable record",
+        "Finish with a small, justified spare-parts plan rather than a second unexamined shopping basket. Connect each proposed spare to a service scenario, an exact assembly identity and a supported replacement path. Ask about current ordering terms and confirm them directly; public documentation alone does not prove stock, delivery time or future availability. Record storage and inspection requirements from the applicable product instructions where relevant.\n\nRetain the identity of removed and replacement parts, the reason for service and the evidence used to accept the returned assembly. Revisit the spare plan when a kit revision, controller configuration or supplier recommendation changes. Keep earlier records so that a future engineer can understand which hardware produced a research result. The purchasing decision then includes a practical route back to useful work, with visible limitations and an owner responsible for keeping that route current."
+      ]
+    ],
+    "checklist": [
+      "Define a likely service interruption and who owns the response.",
+      "Confirm exact replacement identities for the delivered hardware revision.",
+      "Keep mechanical files and parts lists with their applicable generation.",
+      "Review supported access, tools and supplier service boundaries.",
+      "Connect each proposed spare to a documented replacement and acceptance record."
+    ],
+    "sources": [
+      [
+        "ROBOTIS: OP3 platform documentation",
+        "https://emanual.robotis.com/docs/en/platform/op3/introduction/"
+      ],
+      [
+        "Pollen Robotics: Reachy 2 hardware and CAD documentation",
+        "https://docs.pollen-robotics.com/"
+      ],
+      [
+        "Trossen Robotics: Interbotix X-Series arm documentation",
+        "https://docs.trossenrobotics.com/interbotix_xsarms_docs/"
+      ]
+    ],
+    "reviewNote": "Prepared and references reviewed: 18 December 2026. This original editorial guide does not report an independent hardware repair. Confirm exact service procedures and replacement suitability with the manufacturer."
+  },
+  {
     "slug": "depth-camera-workspace-coverage",
     "date": "2026-12-15",
     "updated": "2026-12-15",

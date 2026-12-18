@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-18",
+  "articleSlug": "robot-kit-repairability-spare-parts",
+  "title": "The kit can be built. Can it be repaired?",
+  "englishWords": 989,
+  "originalImages": 2,
+  "languages": [
+    "en",
+    "sr",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "zh",
+    "ja"
+  ],
+  "translationMethod": "model-only",
+  "newOfficialLinks": [
+    "https://emanual.robotis.com/docs/en/platform/op3/introduction/",
+    "https://docs.pollen-robotics.com/",
+    "https://docs.trossenrobotics.com/interbotix_xsarms_docs/",
+    "https://docs.robotis.com/docs/edu/engineer/kit1/"
+  ],
+  "newCatalogResource": "ROBOTIS ENGINEER Kit 1 assembly and support documentation",
+  "correctedLinks": [],
+  "linkAudit": {
+    "existing": 249,
+    "reachable": 225,
+    "unconfirmed": 24,
+    "reviewedArticleAndNewResourceReachable": 4,
+    "removed": 0
+  },
+  "catalogRecords": 122,
+  "suppliers": 200,
+  "checks": [
+    "exactly one new989wordarticle; all26oldposts preserved",
+    "all old translations preserved; complete seven-locale coverage",
+    "country/manual/cache/fallback i18n checks passed",
+    "catalog category/search/translatedsearch/price filters passed",
+    "both original1672x941 images visually inspected and savedWebP",
+    "local article/imagesHTTP200"
+  ],
+  "browserQA": "Browser inventory available, but webview attach timed out. Desktop/mobile visual rendering unverified; responsive layout unchanged.",
+  "publication": "Validated for main push, GitHub Pages and existing owner-private Sites."
+}

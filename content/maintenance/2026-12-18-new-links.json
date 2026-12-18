@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "results": [
+    {
+      "url": "https://emanual.robotis.com/docs/en/platform/op3/introduction/",
+      "status": 200,
+      "finalUrl": "https://emanual.robotis.com/docs/en/platform/op3/introduction/"
+    },
+    {
+      "url": "https://docs.pollen-robotics.com/",
+      "status": 200,
+      "finalUrl": "https://docs.pollen-robotics.com/"
+    },
+    {
+      "url": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/",
+      "status": 200,
+      "finalUrl": "https://docs.trossenrobotics.com/interbotix_xsarms_docs/"
+    },
+    {
+      "url": "https://docs.robotis.com/docs/edu/engineer/kit1/",
+      "status": 200,
+      "finalUrl": "https://docs.robotis.com/docs/edu/engineer/kit1/"
+    }
+  ]
+}
